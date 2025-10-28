@@ -1,0 +1,7 @@
+{
+  "name": "Chat with AI Dame",
+  "description": "A personalized AI chatbot that embodies Dame, a loving software engineer, for his girlfriend to chat and connect with.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
